@@ -1,6 +1,6 @@
 # Project
 
-So, I have created a mini project and this Mini Project is used for Predicting Customer Churn using Machine Learning.
+So, I have created project and this Project is used for Predicting Customer Churn using Machine Learning.
 
 In this case,I have chosen to work on movie data set.
 
