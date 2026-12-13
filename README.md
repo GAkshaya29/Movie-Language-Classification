@@ -1,21 +1,63 @@
-# Project
+# Movie Language Classification Using Machine Learning
 
-So, I have created project and this Project is used for Predicting Customer Churn using Machine Learning.
+## Project Overview
 
-In this case,I have chosen to work on movie data set.
+This project uses machine learning techniques to predict the language of a movie based on its genre information.
 
-The mini project involves the following steps:
+The project uses a movie metadata dataset and applies Natural Language Processing (NLP) techniques to preprocess movie genres and prepare them for classification.
 
-1.	Downloading a dataset of customer information from a subscription-based service (e.g., telecommunications, streaming service) with a target variable of customer churn.
+## Dataset
 
-2.	Preprocessing the dataset by removing irrelevant columns, handling missing values, and converting categorical variables to numerical values.
+The project uses the `movie_metadata.csv` dataset, which contains movie-related information such as:
 
-3.	Splitting the dataset into training and testing sets.
+- Movie title
+- Director name
+- Genres
+- Language
+- Country
+- Budget
+- Gross revenue
+- Release year
+- Content rating
 
-4.	Training several machine learning models, such as logistic regression, decision tree, random forest, and support vector machine, to predict customer churn based on the available features.
+## Technologies Used
 
-5.	Evaluating the performance of each model on the testing set using metrics such as accuracy, precision, recall, and F1 score.
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- NLTK
+- Scikit-learn
+- Jupyter Notebook
 
-6.	Selecting the best-performing model and using it to predict customer churn on a new dataset.
+## Project Workflow
 
-7.	Analyzing the results and discussing the limitations of the approach and possible extensions.
+1. Importing and exploring the movie dataset.
+2. Handling missing values and examining the data.
+3. Cleaning and preprocessing movie genre information.
+4. Tokenizing and processing genre text using NLP techniques.
+5. Converting text data into numerical features using TF-IDF.
+6. Splitting the dataset into training and testing sets.
+7. Applying machine learning classification techniques.
+8. Evaluating model performance using classification metrics.
+
+## Project Structure
+
+```text
+Customer-Churn-Prediction/
+│
+├── Customer_Churn_Prediction.ipynb
+└── README.md
+```
+
+## How to Run
+
+1. Clone or download this repository.
+2. Install the required Python libraries.
+3. Open the Jupyter Notebook.
+4. Make sure the dataset is available in the appropriate location.
+5. Run the notebook cells sequentially.
+
+## Project Status
+
+Academic machine learning project focused on movie metadata preprocessing, NLP, and classification.
